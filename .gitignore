@@ -1,0 +1,18 @@
+# API keys — never push
+.env
+
+# Data files — Kaggle data cannot be redistributed
+superstore.csv
+synthetic_superstore.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Scratch notebooks
+Streamlit code.ipynb
