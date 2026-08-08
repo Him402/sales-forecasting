@@ -1,4 +1,4 @@
-# 📈 Sales Forecasting Dashboard
+# Sales Forecasting Dashboard
 ### Time Series Forecasting with ARIMA, SARIMA, Prophet and Gemini AI
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Retail businesses need reliable sales forecasts to plan inventory, staffing, and
 marketing budgets 3–6 months ahead. A missed forecast in either direction means
@@ -26,7 +26,7 @@ months should we plan our peak inventory around?"*
 
 ---
 
-## 🧑‍💼 Author Background
+## Author Background
 
 **Himanshu Renwal** — transitioning from 8+ years of Business Development
 (Banking, EdTech, IT Recruitment) to Data Science.
@@ -41,7 +41,7 @@ for a business is more valuable than one who only knows the mathematics.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 sales-forecasting/
@@ -56,7 +56,7 @@ sales-forecasting/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Sample Superstore Sales Dataset** — Kaggle
 
@@ -71,7 +71,7 @@ sales-forecasting/
 
 ---
 
-## 🔬 Methodology
+## Methodology
 
 ### Phase 1 — Exploratory Data Analysis
 - Monthly aggregation using `resample('MS')`
@@ -111,7 +111,7 @@ All models evaluated on the same 12-month holdout (2017), never seen during trai
 
 ---
 
-## 🤖 Gemini AI Integration
+## Gemini AI Integration
 
 Prophet handles the forecasting. Gemini handles the communication.
 
@@ -132,20 +132,20 @@ hallucination of figures and makes the pipeline auditable — a principle called
 
 ---
 
-## 🖥️ Streamlit Dashboard — 6 Tabs
+## Streamlit Dashboard — 6 Tabs
 
 | Tab | Content |
 |-----|---------|
-| 📊 Data Overview | Transaction summary, monthly sales chart, rolling average |
-| 🔍 Trend & Seasonality | Decomposition plot, ADF stationarity test |
-| 🧪 Model Comparison | ARIMA vs SARIMA vs Prophet table, forecast vs actual chart, AI anomaly explainer |
-| 🔮 Forecast | Future forecast chart, month-by-month table, CSV download, AI narrative |
-| 💡 Business Insights | Key metrics, plain-English business takeaways |
-| 🤖 Ask AI | Natural language Q&A grounded in actual sales data |
+| Data Overview | Transaction summary, monthly sales chart, rolling average |
+| Trend & Seasonality | Decomposition plot, ADF stationarity test |
+| Model Comparison | ARIMA vs SARIMA vs Prophet table, forecast vs actual chart, AI anomaly explainer |
+| Forecast | Future forecast chart, month-by-month table, CSV download, AI narrative |
+| Business Insights | Key metrics, plain-English business takeaways |
+| Ask AI | Natural language Q&A grounded in actual sales data |
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### 1. Clone the repository
 
@@ -191,7 +191,7 @@ Open `http://localhost:8501` in your browser.
 
 ---
 
-## 🧪 Testing With Synthetic Data
+## Testing With Synthetic Data
 
 To test the app without downloading from Kaggle:
 
@@ -208,7 +208,7 @@ Upload `synthetic_superstore.csv` in the app sidebar.
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 streamlit
@@ -226,7 +226,7 @@ Install all with: `pip install -r requirements.txt`
 
 ---
 
-## 🔐 Security Note
+## Security Note
 
 API keys are managed via environment variables — `.env` locally,
 Streamlit Secrets in production — and are never committed to version control.
@@ -237,7 +237,7 @@ For higher volume, `gemini-1.5-flash` offers 1,500 requests/day free.
 
 ---
 
-## 📁 Related Project
+## Related Project
 
 **Project 1 — Customer Churn Prediction**
 `https://github.com/Him402/customer-churn-prediction`
@@ -248,13 +248,13 @@ and a Streamlit deployment.
 
 ---
 
-## 📄 License
+## License
 
 MIT License — free to use, modify, and distribute with attribution.
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - Superstore dataset — Kaggle (vivek468)
 - Prophet — Meta Open Source
